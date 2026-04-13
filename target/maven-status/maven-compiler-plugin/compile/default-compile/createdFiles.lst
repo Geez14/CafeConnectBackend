@@ -1,0 +1,5 @@
+com\jfs\training\dao\FoodItemDAO.class
+com\jfs\training\services\FoodItemServiceImpl.class
+com\jfs\training\Application.class
+com\jfs\training\services\FoodItemService.class
+com\jfs\training\bean\FoodItemBean.class
